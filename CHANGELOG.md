@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 — 2026-12-14
+
+### Fixed
+- **Spurs did the wrong damage.** Spur, Retractable Spur and Oral Spur did (Str+2)M or (Str+2)L; the core melee table
+  (SRII p.101) prints spurs at **(Str)M**, and the oral spur is "treated as a cyberspur" (p.25). Also fixed on the
+  Six Million Nuyen Street Samurai and the Cyberzombie. sr2e 0.183.1 corrects the copies already in a world.
+
 ## 0.3.0 — 2026-11-15
 
 Requires sr2e 0.156.0 (citations).

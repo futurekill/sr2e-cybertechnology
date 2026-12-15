@@ -16,6 +16,7 @@ Run in a world with sr2e ≥ 0.109.0 and this module enabled.
 - [ ] Buy **Eye Gun** ware and drag the **Eye Gun** weapon: only the ware charges.
 - [ ] **Cybergun (Heavy Pistol)**: Essence 0 (cyberlimb); the weapon fires 9M(SA).
 - [ ] Buy a spare: copy an item to the world, untick installed, then drop it: no surgery.
+- [ ] **Retractable Spur** and **Oral Spur** attack at (Str)M with Unarmed Combat (0.3.1; core p.101).
 
 ## Chrome Kings
 - [ ] Drop each onto a scene: attributes, Reaction, Initiative dice and Body Index as
